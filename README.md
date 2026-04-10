@@ -1,3 +1,14 @@
+A list of translated names for my niece.
+No guarantees given.
+All names fetched from the English site https://warriors.fandom.com
+and the Swedish site https://warriors-svensk.fandom.com.
+
+En lista med namnöversättningar till min brorsdotter.
+Inga garantier ges.
+Alla namn hämtade ifrån den engelska sidan https://warriors.fandom.com
+och den svenska sidan https://warriors-svensk.fandom.com.
+
+
 | Namn på engelska | Namn på svenska |
 | -- | -- |
 | [Antpelt](https://warriors.fandom.com/wiki/Antpelt) | [Myrfäll](https://warriors-svensk.fandom.com/sv/wiki/Myrf%C3%A4ll) |
